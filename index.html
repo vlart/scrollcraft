@@ -55,15 +55,34 @@
       </div>
     </section>
 
-    <!-- 04 — Parallax -->
+    <!-- 04 — Scroll-triggered animation -->
+    <section class="trigger-section" id="trigger" aria-labelledby="trigger-title">
+      <div class="container trigger-layout">
+        <div class="trigger-copy">
+          <p class="eyebrow">03 / CROSS THE THRESHOLD</p>
+          <h2 class="display-title trigger-title" id="trigger-title">SCROLL.<br><em>THEN GO.</em></h2>
+          <p>A scroll-driven animation follows your position. This one starts when the frame enters view and keeps moving while it is visible—even if you stop scrolling.</p>
+          <code>animation-trigger: --impact play pause;</code>
+          <p class="trigger-note">Experimental CSS. In browsers without animation triggers, the artwork follows scroll position or stays still.</p>
+        </div>
+        <div class="trigger-demo" aria-hidden="true">
+          <span class="trigger-demo-label">03 / SCROLL-TRIGGERED</span>
+          <span class="trigger-ring"><span class="trigger-ring-pip"></span></span>
+          <span class="trigger-burst"><span class="trigger-burst-inner">GO<span class="period">.</span></span></span>
+          <span class="trigger-demo-footer">CROSS THE LINE / WATCH IT PLAY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — Parallax -->
     <section class="depth-section" id="depth" aria-labelledby="depth-title">
       <div class="depth-grid" aria-hidden="true"></div><div class="depth-sun depth-layer-slow" aria-hidden="true"></div><div class="depth-ring depth-layer-fast" aria-hidden="true"></div><div class="depth-star depth-layer-fast" aria-hidden="true">✳</div><div class="depth-pill depth-layer-slow" aria-hidden="true">CSS / SPACE</div><div class="depth-ground" aria-hidden="true"></div>
-      <div class="container depth-content"><p class="eyebrow">03 / DIFFERENT SPEEDS, ONE SCROLL</p><h2 class="display-title" id="depth-title">DEPTH<br>WITHOUT<br><em>JAVASCRIPT.</em></h2><p>Foreground and background travel at different speeds. The page becomes a small universe.</p></div>
+      <div class="container depth-content"><p class="eyebrow">04 / DIFFERENT SPEEDS, ONE SCROLL</p><h2 class="display-title" id="depth-title">DEPTH<br>WITHOUT<br><em>JAVASCRIPT.</em></h2><p>Foreground and background travel at different speeds. The page becomes a small universe.</p></div>
       <span class="depth-coordinate" aria-hidden="true">X: 00.00 / Y: SCROLL</span>
     </section>
 
-    <!-- 05 — Stacking cards -->
-    <section class="stack-section" id="stack" aria-labelledby="stack-title"><div class="container stack-intro"><p class="eyebrow">04 / A LITTLE LAYER THEORY</p><h2 class="display-title" id="stack-title">STACK. SCROLL.<br><em>REPEAT.</em></h2><p>Four ideas. One sticky rhythm. Keep going.</p></div>
+    <!-- 06 — Stacking cards -->
+    <section class="stack-section" id="stack" aria-labelledby="stack-title"><div class="container stack-intro"><p class="eyebrow">05 / A LITTLE LAYER THEORY</p><h2 class="display-title" id="stack-title">STACK. SCROLL.<br><em>REPEAT.</em></h2><p>Four ideas. One sticky rhythm. Keep going.</p></div>
       <div class="stack-stage">
         <article class="stack-card stack-card-one"><div class="stack-top"><span>01 / 04</span><span>THE RESET</span></div><h3>LESS<br>JAVASCRIPT<span class="period">.</span></h3><div class="stack-bottom"><span>LESS TO SHIP. LESS TO MAINTAIN.</span></div><div class="stack-shape stack-shape-one" aria-hidden="true"></div></article>
         <article class="stack-card stack-card-two"><div class="stack-top"><span>02 / 04</span><span>THE TOOL</span></div><h3>MORE<br>CSS<span class="period">.</span></h3><div class="stack-bottom"><span>MORE POWER IN THE PLATFORM.</span></div><div class="stack-shape stack-shape-two" aria-hidden="true"></div></article>
@@ -72,13 +91,13 @@
       </div>
     </section>
 
-    <!-- 06 — Illustration reveal -->
-    <section class="art-section" id="art" aria-labelledby="art-title"><div class="container art-heading"><p class="eyebrow">05 / SOMETHING UNDER THE SURFACE</p><h2 class="display-title" id="art-title">REVEAL THE<br><em>UNEXPECTED.</em></h2><p>A whole world, uncovered by a single CSS mask.</p></div>
-      <div class="art-frame"><div class="art-back"><span class="art-back-label">KEEP SCROLLING</span><span class="art-back-star" aria-hidden="true">✳</span><span class="art-back-number">05 — 08</span></div><div class="art-reveal" role="img" aria-label="Abstract landscape with a coral sun, purple mountains, and a bright cyan sky"><svg viewBox="0 0 1400 780" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#42d9e8"/><stop offset="1" stop-color="#e2fbab"/></linearGradient><linearGradient id="mountain" x2="1" y2="1"><stop stop-color="#883dff"/><stop offset="1" stop-color="#37236d"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#17142b" opacity=".18"/></pattern></defs><rect width="1400" height="780" fill="url(#sky)"/><rect width="1400" height="780" fill="url(#dots)"/><circle cx="1000" cy="282" r="175" fill="#ff806d"/><circle cx="1000" cy="282" r="215" fill="none" stroke="#17142b" stroke-width="3"/><path d="M0 515 225 340 410 495 665 248 1010 620 1400 330V780H0Z" fill="url(#mountain)"/><path d="M0 633 290 466 541 639 780 420 1150 732 1400 523V780H0Z" fill="#17142b"/><path d="M0 709c230-77 412-60 620 23 215 86 470 7 780-85v133H0Z" fill="#b8f66b"/><path d="M70 90h170M70 108h105M1170 598h160M1235 618h95" stroke="#17142b" stroke-width="4"/><path d="m227 161 10 29 29 10-29 10-10 29-10-29-29-10 29-10ZM1210 107l7 22 22 7-22 7-7 22-7-22-22-7 22-7Z" fill="#17142b"/></svg><span class="art-overlay">THE MAGIC<br>WAS HERE<br>ALL ALONG<span class="period">.</span></span></div></div>
+    <!-- 07 — Illustration reveal -->
+    <section class="art-section" id="art" aria-labelledby="art-title"><div class="container art-heading"><p class="eyebrow">06 / SOMETHING UNDER THE SURFACE</p><h2 class="display-title" id="art-title">REVEAL THE<br><em>UNEXPECTED.</em></h2><p>A whole world, uncovered by a single CSS mask.</p></div>
+      <div class="art-frame"><div class="art-back"><span class="art-back-label">KEEP SCROLLING</span><span class="art-back-star" aria-hidden="true">✳</span><span class="art-back-number">06 — 09</span></div><div class="art-reveal" role="img" aria-label="Abstract landscape with a coral sun, purple mountains, and a bright cyan sky"><svg viewBox="0 0 1400 780" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#42d9e8"/><stop offset="1" stop-color="#e2fbab"/></linearGradient><linearGradient id="mountain" x2="1" y2="1"><stop stop-color="#883dff"/><stop offset="1" stop-color="#37236d"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#17142b" opacity=".18"/></pattern></defs><rect width="1400" height="780" fill="url(#sky)"/><rect width="1400" height="780" fill="url(#dots)"/><circle cx="1000" cy="282" r="175" fill="#ff806d"/><circle cx="1000" cy="282" r="215" fill="none" stroke="#17142b" stroke-width="3"/><path d="M0 515 225 340 410 495 665 248 1010 620 1400 330V780H0Z" fill="url(#mountain)"/><path d="M0 633 290 466 541 639 780 420 1150 732 1400 523V780H0Z" fill="#17142b"/><path d="M0 709c230-77 412-60 620 23 215 86 470 7 780-85v133H0Z" fill="#b8f66b"/><path d="M70 90h170M70 108h105M1170 598h160M1235 618h95" stroke="#17142b" stroke-width="4"/><path d="m227 161 10 29 29 10-29 10-10 29-10-29-29-10 29-10ZM1210 107l7 22 22 7-22 7-7 22-7-22-22-7 22-7Z" fill="#17142b"/></svg><span class="art-overlay">THE MAGIC<br>WAS HERE<br>ALL ALONG<span class="period">.</span></span></div></div>
     </section>
 
-    <!-- 07 — Horizontal story -->
-    <section class="story-section" id="story" aria-labelledby="story-title"><div class="story-intro container"><p class="eyebrow">06 / TURN THE PAGE SIDEWAYS</p><h2 class="display-title" id="story-title">SCROLL DOWN.<br><em>MOVE SIDEWAYS.</em></h2><p>One vertical scroll. Four chapters across.</p></div>
+    <!-- 08 — Horizontal story -->
+    <section class="story-section" id="story" aria-labelledby="story-title"><div class="story-intro container"><p class="eyebrow">07 / TURN THE PAGE SIDEWAYS</p><h2 class="display-title" id="story-title">SCROLL DOWN.<br><em>MOVE SIDEWAYS.</em></h2><p>One vertical scroll. Four chapters across.</p></div>
       <div class="story-stage"><div class="story-sticky"><div class="story-track">
         <article class="story-panel story-panel-one"><span class="story-index">01 / THE BEFORE</span><div class="story-panel-inner"><p class="story-kicker">IT USED TO BE COMPLICATED</p><h3>THE<br>OLD WAY<span class="period">.</span></h3><p>Scroll listeners. Position math. Animation loops. A lot of code for a little movement.</p></div><span class="story-deco story-deco-one" aria-hidden="true">{ }</span></article>
         <article class="story-panel story-panel-two"><span class="story-index">02 / THE ARRIVAL</span><div class="story-panel-inner"><p class="story-kicker">THEN THE PLATFORM MOVED</p><h3>ENTER<br>CSS<span class="period">.</span></h3><p>The timeline lives right where the design lives. In the stylesheet.</p></div><span class="story-deco story-deco-two" aria-hidden="true">✳</span></article>
@@ -87,8 +106,8 @@
       </div></div></div>
     </section>
 
-    <!-- 08 — Final -->
-    <section class="final-section" id="final" aria-labelledby="final-title"><div class="final-halo" aria-hidden="true"></div><div class="container final-content"><p class="eyebrow">07 / KEEP EXPERIMENTING</p><h2 id="final-title">THE FUTURE OF<br><span>WEB ANIMATION</span><br>IS ALREADY HERE<span class="period">.</span></h2><div class="final-bottom"><p>And it's written in CSS.</p><div class="final-actions"><a class="button button-primary" href="https://github.com/vlart/scrollcraft">EXPLORE THE CSS</a><a class="button button-outline" href="https://developer.chrome.com/docs/css-ui/scroll-driven-animations">LEARN MORE</a></div></div><div class="final-meta"><span>0 JAVASCRIPT. 0 DEPENDENCIES. 100% NATIVE CSS SCROLL ANIMATIONS.</span><a href="#top">BACK TO TOP</a></div></div></section>
+    <!-- 09 — Final -->
+    <section class="final-section" id="final" aria-labelledby="final-title"><div class="final-halo" aria-hidden="true"></div><div class="container final-content"><p class="eyebrow">08 / KEEP EXPERIMENTING</p><h2 id="final-title">THE FUTURE OF<br><span>WEB ANIMATION</span><br>IS ALREADY HERE<span class="period">.</span></h2><div class="final-bottom"><p>And it's written in CSS.</p><div class="final-actions"><a class="button button-primary" href="https://github.com/vlart/scrollcraft">EXPLORE THE CSS</a><a class="button button-outline" href="https://developer.chrome.com/docs/css-ui/scroll-driven-animations">LEARN MORE</a></div></div><div class="final-meta"><span>0 JAVASCRIPT. 0 DEPENDENCIES. 100% NATIVE CSS SCROLL ANIMATIONS.</span><a href="#top">BACK TO TOP</a></div></div></section>
   </main>
 </body>
 </html>
