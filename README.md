@@ -1,5 +1,7 @@
 # Scrollcraft
 
+Check the DEMO: https://vlart.github.io/scrollcraft/
+
 **Scroll is the new timeline.** Scrollcraft is a single-page visual experiment built with HTML5 and modern CSS. Native CSS Scroll-driven Animations tie movement to page and element scroll positions. There is no JavaScript, framework, dependency, or build step.
 
 The source is deliberately small: [`index.html`](index.html) contains the content and inline SVG illustration; [`styles.css`](styles.css) contains the design and all motion. The page uses relative paths and works at a GitHub Pages repository subpath.
